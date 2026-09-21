@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bigul.cn/sitemap.xml

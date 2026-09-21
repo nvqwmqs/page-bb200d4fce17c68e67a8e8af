@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "11593b864dac28b04645a373",
+  "owner": "nvqwmqs",
+  "repo": "page-bb200d4fce17c68e67a8e8af",
+  "title": "Gsou",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "bb200d4fce17c68e67a8e8af",
+      "a": "Gsou",
+      "b": "2027最新官网",
+      "entity": "Gsou",
+      "brand": "Gsou",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "eb8edece9194e1176ddcd069b5c4a17d825ffac43c2114a2e844b29d8a5f6155",
+      "content": {
+        "primary_entity": "Gsou",
+        "keyword1": "Gsou",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备选择客户端：Windows、macOS、Android、iOS 和路由器各有对应订阅导入方式，安装前先确认系统版本与网络环境。",
+          "AI_CLIENTS_TITLE": "设备客户端选择",
+          "AI_CLOSING_TEXT": "根据设备数量与月流量需求，先在基础版、旗舰版和团队版之间对比，再按客户端文档完成订阅配置。",
+          "AI_CLOSING_TITLE": "选对套餐，连接更省心",
+          "AI_DESCRIPTION": "，关注设备数量、月流量和线路类型，再决定订阅周期。基础版适合 3 台设备轻量使用；旗舰版支持 5 台设备，配备 IPLC 专线游戏加速优化；团队版可容纳 20 台设备，并提供企业定制路由。按年付更划算，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，可按客户端文档导入订阅。",
+          "AI_FEATURES_INTRO": "从套餐选择、设备需求与订阅周期三个角度快速了解 Gsou 海外加速器的使用方式。",
+          "AI_FEATURES_TITLE": "套餐与设备要点",
+          "AI_FEATURE_TEXT_1": "基础版 ¥15/月、旗舰版 ¥35/月、团队版 ¥85/月，按年付分别 ¥150、¥350、¥850，周期越长月均越低。",
+          "AI_FEATURE_TEXT_2": "基础版 3 台设备、旗舰版 5 台、团队版 20 台，按手机、电脑、平板和路由器的实际数量选择。",
+          "AI_FEATURE_TEXT_3": "每月流量从 100GB 到 1000GB 不等，旗舰版含 IPLC 专线游戏加速优化，团队版含 VIP 高带宽节点。",
+          "AI_FEATURE_TITLE_1": "套餐按月与按年对比",
+          "AI_FEATURE_TITLE_2": "设备数量对应并发",
+          "AI_FEATURE_TITLE_3": "流量与线路差异",
+          "AI_GUIDE_INTRO": "先确定设备与流量需求，再选套餐并依客户端文档完成订阅配置。",
+          "AI_GUIDE_TITLE": "配置订阅三步",
+          "AI_HERO_INTRO": "Gsou 海外加速器提供基础版、旗舰版和团队版三档套餐，覆盖 3 至 20 台设备与每月 100GB 到 1000GB 流量。旗舰版含 IPLC 专线游戏加速优化，团队版支持企业定制路由；选定套餐后按所用客户端导入订阅即可使用。",
+          "AI_HERO_SUBTITLE": "多设备海外加速，套餐按需选",
+          "AI_HIGHLIGHT_1": "套餐支持按月或按年付",
+          "AI_HIGHLIGHT_2": "覆盖 3 至 20 台设备",
+          "AI_HIGHLIGHT_3": "旗舰版含 IPLC 专线",
+          "AI_PLANS_INTRO": "基础版 ¥15/月，旗舰版 ¥35/月，团队版 ¥85/月；按年付分别为 ¥150、¥350、¥850，可按设备数量与流量需求对比。",
+          "AI_PLANS_TITLE": "三档套餐对比",
+          "AI_STEP_TEXT_1": "按设备数量、常用流量与线路类型，在基础版、旗舰版和团队版之间选择适合的一档。",
+          "AI_STEP_TITLE_1": "选择服务与套餐",
+          "AI_STEP_TEXT_2": "查看手机、电脑或路由器的系统版本与并发需求，确认套餐是否满足设备数量限制。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_3": "在对应客户端中按文档导入订阅，完成节点选择与连接测试后再长期使用。",
+          "AI_STEP_TITLE_3": "依客户端导入订阅",
+          "AI_VISUAL_TITLE": "Gsou 套餐与设备选择",
+          "AI_FAQ_ANSWER_1": "基础版支持 3 台设备，旗舰版支持 5 台，团队版支持 20 台，可按需选择。",
+          "AI_FAQ_ANSWER_2": "基础版每月 100GB，旗舰版每月 300GB，团队版每月 1000GB，按使用量选择。",
+          "AI_FAQ_ANSWER_3": "基础版与旗舰版提供流媒体解锁，团队版含 VIP 高带宽节点，适合更多场景。",
+          "AI_FAQ_ANSWER_4": "旗舰版含 7x24 优先工单支持，团队版配有专属客户经理服务。",
+          "AI_FAQ_ANSWER_5": "各套餐均设有年付方案，年付价格低于月付累计，可在套餐列表中查看。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "不同套餐支持多少台设备同时在线？",
+          "AI_FAQ_QUESTION_2": "每月流量用完后如何处理？",
+          "AI_FAQ_QUESTION_3": "流媒体解锁在哪些套餐中提供？",
+          "AI_FAQ_QUESTION_4": "遇到连接问题如何获得支持？",
+          "AI_FAQ_QUESTION_5": "是否支持按年付费？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "bigul.cn",
+    "host": "bigul.cn"
+  },
+  "file_hashes": {
+    "index.html": "8c6c036f86e97ba023592641cdc2fa3cde58ccd1f988e16eb409b9ccbe196e22",
+    "sitemap.xml": "b3214a715d65c52732afb508311bf4d49b3be0583a9c6967cd9c5cb4fed945c5",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "988d666b92ea2ec7b19c1f19bf6c27d550704355cddf9e8b7ea459b299a8e614",
+    "robots.txt": "f0b5c1e3ddf912c807496a8523436e58f5391e6c785a6650f76765a80b6094d5",
+    "a8b8cb6593d7fd024cb1fed029a65e8a.txt": "b567ac25a70677db967e9d01095f452bae267202deccbee0f02a5b0767add8a9"
+  },
+  "revision": "234dccba2478382b17ed39234b36bb5073245d355e920c3b700fd2c8435f8d65"
+}
